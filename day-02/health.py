@@ -1,7 +1,7 @@
 def is_healthy(status_code: int) -> bool:
-    """Check whether an HTTP status code indicates a healthy response."""
+    """Check whether an HTTP status code indicates success."""
 
-    return status_code >= 200
+    return 200 <= status_code < 300
 
 
 if __name__ == "__main__":
