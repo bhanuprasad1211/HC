@@ -3,7 +3,6 @@ def is_healthy(status_code: int) -> bool:
 
     return 200 <= status_code < 300
 
-
 if __name__ == "__main__":
     result = is_healthy(200)
 
